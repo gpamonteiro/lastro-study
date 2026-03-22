@@ -1,0 +1,24 @@
+{
+  "name": "petrobras-lastro-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App de estudos offline para concurso Petrobras — Operação de Lastro",
+  "scripts": {
+    "dev": "npx serve public -l 3000",
+    "build": "echo 'Static site — no build needed'",
+    "deploy": "npx vercel --prod",
+    "cap:init": "npx cap init 'Lastro Study' com.petrobras.lastro --web-dir public",
+    "cap:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "apk": "cd android && ./gradlew assembleDebug && echo 'APK em android/app/build/outputs/apk/debug/'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "serve": "^14.0.0"
+  }
+}
